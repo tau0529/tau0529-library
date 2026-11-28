@@ -4,10 +4,7 @@ data:
   - icon: ':heavy_check_mark:'
     path: include/base.hpp
     title: include/base.hpp
-  _extendedRequiredBy:
-  - icon: ':warning:'
-    path: include/all.hpp
-    title: include/all.hpp
+  _extendedRequiredBy: []
   _extendedVerifiedWith:
   - icon: ':heavy_check_mark:'
     path: verify/data_structures/SegmentTree.test.cpp
@@ -141,8 +138,7 @@ data:
   - include/base.hpp
   isVerificationFile: false
   path: include/data_structures/SegmentTree.hpp
-  requiredBy:
-  - include/all.hpp
+  requiredBy: []
   timestamp: '2026-10-21 19:31:50+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:

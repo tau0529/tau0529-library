@@ -4,10 +4,7 @@ data:
   - icon: ':heavy_check_mark:'
     path: include/base.hpp
     title: include/base.hpp
-  _extendedRequiredBy:
-  - icon: ':warning:'
-    path: include/all.hpp
-    title: include/all.hpp
+  _extendedRequiredBy: []
   _extendedVerifiedWith: []
   _isVerificationFailed: false
   _pathExtension: hpp
@@ -129,8 +126,7 @@ data:
   - include/base.hpp
   isVerificationFile: false
   path: include/math/BaseMath.hpp
-  requiredBy:
-  - include/all.hpp
+  requiredBy: []
   timestamp: '2026-10-23 00:14:44+09:00'
   verificationStatus: LIBRARY_NO_TESTS
   verifiedWith: []

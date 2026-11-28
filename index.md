@@ -3,9 +3,6 @@ data:
   libraryCategories:
   - name: include
     pages:
-    - icon: ':warning:'
-      path: include/all.hpp
-      title: include/all.hpp
     - icon: ':heavy_check_mark:'
       path: include/base.hpp
       title: include/base.hpp

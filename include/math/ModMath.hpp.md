@@ -4,10 +4,7 @@ data:
   - icon: ':heavy_check_mark:'
     path: include/base.hpp
     title: include/base.hpp
-  _extendedRequiredBy:
-  - icon: ':warning:'
-    path: include/all.hpp
-    title: include/all.hpp
+  _extendedRequiredBy: []
   _extendedVerifiedWith:
   - icon: ':heavy_check_mark:'
     path: verify/math/ModMath.test.cpp
@@ -133,8 +130,7 @@ data:
   - include/base.hpp
   isVerificationFile: false
   path: include/math/ModMath.hpp
-  requiredBy:
-  - include/all.hpp
+  requiredBy: []
   timestamp: '2026-10-23 22:46:58+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:

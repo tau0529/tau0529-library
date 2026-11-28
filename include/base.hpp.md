@@ -2,9 +2,6 @@
 data:
   _extendedDependsOn: []
   _extendedRequiredBy:
-  - icon: ':warning:'
-    path: include/all.hpp
-    title: include/all.hpp
   - icon: ':heavy_check_mark:'
     path: include/data_structures/SegmentTree.hpp
     title: SegmentTree
@@ -70,7 +67,6 @@ data:
   - include/data_structures/SparseTable.hpp
   - include/data_structures/SegmentTree.hpp
   - include/data_structures/WeightedUnionFind.hpp
-  - include/all.hpp
   - include/math/BaseMath.hpp
   - include/math/Eratosthenes.hpp
   - include/math/IsPrime.hpp
