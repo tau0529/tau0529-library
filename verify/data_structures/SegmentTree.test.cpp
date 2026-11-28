@@ -16,7 +16,7 @@ int main() {
     int N, Q; cin >> N >> Q;
     vector<int64_t> A(N);
     for (int i = 0; i < N; i++) cin >> A[i];
-    segtree<int64_t, op, e> tree(A);
+    SegmentTree<int64_t, op, e> tree(A);
     while (Q--) {
         int t; cin >> t;
         if (t == 0) {
