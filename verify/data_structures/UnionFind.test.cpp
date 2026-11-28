@@ -1,5 +1,5 @@
 #define PROBLEM "https://judge.yosupo.jp/problem/unionfind"
-#include "../include/data_structures/UnionFind.hpp"
+#include "../../include/data_structures/UnionFind.hpp"
 
 int main() {
     ios::sync_with_stdio(false);
