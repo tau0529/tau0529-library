@@ -9,3 +9,4 @@
 #include "math/ModMath.hpp"
 #include "math/IsPrime.hpp"
 #include "math/Eratosthenes.hpp"
+#include "math/Factorization.hpp"
