@@ -63,8 +63,5 @@ data:
     - icon: ':heavy_check_mark:'
       path: verify/math/ModMath.test.cpp
       title: verify/math/ModMath.test.cpp
-    - icon: ':heavy_check_mark:'
-      path: verify/math/ModMath_nPr.test.cpp
-      title: verify/math/ModMath_nPr.test.cpp
 layout: toppage
 ---
