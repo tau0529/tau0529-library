@@ -2,7 +2,7 @@
 #include "../../include/data_structures/SparseTable.hpp"
 
 int op(int a, int b) {
-    return max(a, b);
+    return min(a, b);
 }
 
 int main() {
