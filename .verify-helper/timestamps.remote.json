@@ -3,6 +3,6 @@
 "verify/data_structures/SparseTable.test.cpp": "2026-11-30 01:45:27 +0900",
 "verify/data_structures/UnionFind.test.cpp": "2026-11-30 01:45:27 +0900",
 "verify/data_structures/WeightedUnionFind.test.cpp": "2026-11-30 01:45:27 +0900",
-"verify/math/IsPrime.test.cpp": "2026-11-28 15:33:16 +0900",
+"verify/math/IsPrime.test.cpp": "2026-11-30 01:55:04 +0900",
 "verify/math/ModMath.test.cpp": "2026-11-28 18:10:15 +0900"
 }
