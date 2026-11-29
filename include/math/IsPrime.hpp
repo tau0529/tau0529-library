@@ -3,7 +3,7 @@
 
 /// @brief ミラーラビンの素数判定
 /// @return 素数なら true
-/// @note O(log n)
+/// @note O(log N)
 /// @see https://judge.yosupo.jp/submission/412833
 /// @see https://drken1215.hatenablog.com/entry/2023/05/23/233000
 bool is_prime(int64_t n) {
