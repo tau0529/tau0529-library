@@ -1,5 +1,5 @@
 ---
-title: Factorization
+title: 素因数分解アルゴリズム
 documentation_of: ../../include/math/Factorization.hpp
 ---
 

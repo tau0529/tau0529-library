@@ -1,5 +1,5 @@
 ---
-title: IsPrime
+title: 素数判定(ミラーラビン)
 documentation_of: ../../include/math/IsPrime.hpp
 ---
 

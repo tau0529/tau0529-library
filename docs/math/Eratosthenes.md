@@ -1,5 +1,5 @@
 ---
-title: Eratosthenes
+title: エトラステネスの篩
 documentation_of: ../../include/math/Eratosthenes.hpp
 ---
 

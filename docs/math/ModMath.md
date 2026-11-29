@@ -1,5 +1,5 @@
 ---
-title: ModMath
+title: ModMath(数学関連の事前計算をするstruct)
 documentation_of: ../../include/math/ModMath.hpp
 ---
 
@@ -30,5 +30,5 @@ mod上のnCrなどの数学関連
   - 前提: n >= 0
 - `int64_t nHr(int n, int r)`: nHr: $O(1)$（非拡張時）
   - 前提: n >= 0, r >= 0
-- `int64_t multinomial(const vector<T> &v)`: $O(|v|)$（非拡張時）
+- `int64_t multinomial(const vector<T> &v)`: 多項係数: $O(|v|)$（非拡張時）
   - 前提: すべての項は0以上であること
