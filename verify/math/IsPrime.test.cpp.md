@@ -23,7 +23,7 @@ data:
     \ atcoder;\n    #define HAS_ACL 1\n#else\n    #define HAS_ACL 0\n#endif\n#line\
     \ 3 \"include/math/IsPrime.hpp\"\n\n/// @brief \u30DF\u30E9\u30FC\u30E9\u30D3\u30F3\
     \u306E\u7D20\u6570\u5224\u5B9A\n/// @return \u7D20\u6570\u306A\u3089 true\n///\
-    \ @note O(log n)\n/// @see https://judge.yosupo.jp/submission/412833\n/// @see\
+    \ @note O(log N)\n/// @see https://judge.yosupo.jp/submission/412833\n/// @see\
     \ https://drken1215.hatenablog.com/entry/2023/05/23/233000\nbool is_prime(int64_t\
     \ n) {\n    if (n <= 1) return false;\n    if (n == 2) return true;\n    if (n\
     \ % 2 == 0) return false;\n    int64_t d = n - 1;\n    int s = 0;\n    while (!(d\
@@ -52,7 +52,7 @@ data:
   isVerificationFile: true
   path: verify/math/IsPrime.test.cpp
   requiredBy: []
-  timestamp: '2026-11-28 15:33:16+09:00'
+  timestamp: '2026-11-30 01:55:04+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: verify/math/IsPrime.test.cpp
