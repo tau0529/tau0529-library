@@ -72,7 +72,7 @@ title: IsPrime
 
 ## 仕様
 
-- `bool is_prime(int64_t n)`: ミラーラビンの素数判定：$O(\log N)$
+- `bool is_prime(int64_t n)`: ミラーラビンの素数判定: $O(\log N)$
   - 戻り値: 素数なら true
 
 ## 提出結果
