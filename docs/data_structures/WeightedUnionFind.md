@@ -7,6 +7,8 @@ documentation_of: ../../include/data_structures/WeightedUnionFind.hpp
 
 重み付きUnion-Find
 
+- テンプレートパラメータ `T`: 重みの型
+
 ## 仕様
 
 - `WeightedUnionFind(int n)`: n 個の要素で初期化：O(N)
