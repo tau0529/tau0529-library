@@ -1,6 +1,6 @@
 ---
 title: Union-Find
-documentation_of: ../include/data_structures/UnionFind.hpp
+documentation_of: ../../include/data_structures/UnionFind.hpp
 ---
 
 ## 概要
