@@ -16,7 +16,7 @@ data:
     title: "\u91CD\u307F\u4ED8\u304DUnion-Find"
   - icon: ':warning:'
     path: include/math/BaseMath.hpp
-    title: "a \u306E b \u4E57"
+    title: BaseMath
   - icon: ':warning:'
     path: include/math/Eratosthenes.hpp
     title: "\u30A8\u30C8\u30E9\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
