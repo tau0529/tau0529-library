@@ -30,13 +30,13 @@ data:
       title: Eratosthenes
     - icon: ':warning:'
       path: include/math/Factorization.hpp
-      title: "\u7D20\u56E0\u6570\u5206\u89E3"
+      title: Factorization
     - icon: ':heavy_check_mark:'
       path: include/math/IsPrime.hpp
       title: IsPrime
     - icon: ':heavy_check_mark:'
       path: include/math/ModMath.hpp
-      title: "mod\u4E0A\u306E\u8A08\u7B97"
+      title: ModMath
   verificationCategories:
   - name: verify/data_structures
     pages:
