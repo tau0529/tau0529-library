@@ -67,7 +67,7 @@ title: Eratosthenes
 ## 仕様
 
 - `vector<bool> eratosthenes(int64_t n)`: エラトステネスの篩：O(n log log n)
-  - 戻り値: n 以下の値が素数であるか
+  - 戻り値: n 以下の値が素数であるかのbool値リスト
   - 前提: n >= 0
 - `vector<int64_t> prime_list(int64_t n)`: 素数リスト：O(n log log n)
   - 戻り値: n 以下の素数一覧
