@@ -4,7 +4,7 @@
 /// @brief エラトステネスの篩
 /// @return n 以下の値が素数であるか
 /// @pre n >= 0
-/// @note O(n log log n)
+/// @note O(N log log N)
 /// @see https://judge.yosupo.jp/submission/412844
 /// @see https://info.atcoder.jp/entry/algorithm_lectures/prime_sieve
 vector<bool> eratosthenes(int64_t n) {
@@ -22,7 +22,7 @@ vector<bool> eratosthenes(int64_t n) {
 /// @brief 素数リスト
 /// @return n 以下の素数一覧
 /// @pre n >= 0
-/// @note O(n log log n)
+/// @note O(N log log N)
 /// @see https://judge.yosupo.jp/submission/412844
 /// @see https://info.atcoder.jp/entry/algorithm_lectures/prime_sieve
 vector<int64_t> prime_list(int64_t n) {
