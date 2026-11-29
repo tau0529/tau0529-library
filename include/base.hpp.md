@@ -19,16 +19,17 @@ data:
     title: "a \u306E b \u4E57"
   - icon: ':warning:'
     path: include/math/Eratosthenes.hpp
-    title: Eratosthenes
+    title: "\u30A8\u30C8\u30E9\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
   - icon: ':warning:'
     path: include/math/Factorization.hpp
-    title: Factorization
+    title: "\u7D20\u56E0\u6570\u5206\u89E3\u30A2\u30EB\u30B4\u30EA\u30BA\u30E0"
   - icon: ':heavy_check_mark:'
     path: include/math/IsPrime.hpp
-    title: IsPrime
+    title: "\u7D20\u6570\u5224\u5B9A(\u30DF\u30E9\u30FC\u30E9\u30D3\u30F3)"
   - icon: ':heavy_check_mark:'
     path: include/math/ModMath.hpp
-    title: ModMath
+    title: "ModMath(\u6570\u5B66\u95A2\u9023\u306E\u4E8B\u524D\u8A08\u7B97\u3092\u3059\
+      \u308Bstruct)"
   _extendedVerifiedWith:
   - icon: ':heavy_check_mark:'
     path: verify/data_structures/SegmentTree.test.cpp

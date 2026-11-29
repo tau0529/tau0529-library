@@ -77,7 +77,7 @@ data:
   verifiedWith: []
 documentation_of: include/math/Factorization.hpp
 layout: document
-title: Factorization
+title: "\u7D20\u56E0\u6570\u5206\u89E3\u30A2\u30EB\u30B4\u30EA\u30BA\u30E0"
 ---
 
 ## 概要

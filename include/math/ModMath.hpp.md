@@ -137,7 +137,8 @@ data:
   - verify/math/ModMath.test.cpp
 documentation_of: include/math/ModMath.hpp
 layout: document
-title: ModMath
+title: "ModMath(\u6570\u5B66\u95A2\u9023\u306E\u4E8B\u524D\u8A08\u7B97\u3092\u3059\
+  \u308Bstruct)"
 ---
 
 ## 概要
@@ -167,5 +168,5 @@ mod上のnCrなどの数学関連
   - 前提: n >= 0
 - `int64_t nHr(int n, int r)`: nHr: $O(1)$（非拡張時）
   - 前提: n >= 0, r >= 0
-- `int64_t multinomial(const vector<T> &v)`: $O(|v|)$（非拡張時）
+- `int64_t multinomial(const vector<T> &v)`: 多項係数: $O(|v|)$（非拡張時）
   - 前提: すべての項は0以上であること

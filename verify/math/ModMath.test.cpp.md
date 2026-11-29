@@ -6,7 +6,8 @@ data:
     title: include/base.hpp
   - icon: ':heavy_check_mark:'
     path: include/math/ModMath.hpp
-    title: ModMath
+    title: "ModMath(\u6570\u5B66\u95A2\u9023\u306E\u4E8B\u524D\u8A08\u7B97\u3092\u3059\
+      \u308Bstruct)"
   _extendedRequiredBy: []
   _extendedVerifiedWith: []
   _isVerificationFailed: false

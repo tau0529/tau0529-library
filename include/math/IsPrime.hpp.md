@@ -63,7 +63,7 @@ data:
   - verify/math/IsPrime.test.cpp
 documentation_of: include/math/IsPrime.hpp
 layout: document
-title: IsPrime
+title: "\u7D20\u6570\u5224\u5B9A(\u30DF\u30E9\u30FC\u30E9\u30D3\u30F3)"
 ---
 
 ## 概要
