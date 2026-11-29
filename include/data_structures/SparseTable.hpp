@@ -6,6 +6,7 @@
 /// @tparam op 二項演算
 /// @pre 結合律を満たして、べき等であること
 /// @see https://judge.yosupo.jp/submission/412288
+/// @see https://info.atcoder.jp/entry/algorithm_lectures/sparse_table
 template <typename T, typename op>
 struct SparseTable {
     int n;
