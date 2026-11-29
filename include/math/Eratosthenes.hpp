@@ -6,6 +6,7 @@
 /// @pre n >= 0
 /// @note O(n log log n)
 /// @see https://judge.yosupo.jp/submission/412844
+/// @see https://info.atcoder.jp/entry/algorithm_lectures/prime_sieve
 vector<bool> eratosthenes(int64_t n) {
     vector<bool> res(n + 1, true);
     res[0] = false;
@@ -23,6 +24,7 @@ vector<bool> eratosthenes(int64_t n) {
 /// @pre n >= 0
 /// @note O(n log log n)
 /// @see https://judge.yosupo.jp/submission/412844
+/// @see https://info.atcoder.jp/entry/algorithm_lectures/prime_sieve
 vector<int64_t> prime_list(int64_t n) {
     vector<bool> P = eratosthenes(n);
     vector<int64_t> res;

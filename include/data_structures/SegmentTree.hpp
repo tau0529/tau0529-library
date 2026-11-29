@@ -32,7 +32,7 @@ struct SegmentTree {
     /// @brief i 番目に x を代入
     /// @param i インデックス
     /// @param x 値
-    /// @note O(logN)
+    /// @note O(log N)
     void set(int i, S x) {
         i += n;
         seg[i] = x;
@@ -59,7 +59,7 @@ struct SegmentTree {
     /// @param l 左端
     /// @param r 右端
     /// @return 値
-    /// @note O(logN)
+    /// @note O(log N)
     S prod(int l, int r) const {
         S ans_l = e(), ans_r = e();
         for (l += n, r += n; l < r; l >>= 1, r >>= 1) {
@@ -72,7 +72,7 @@ struct SegmentTree {
     /// @brief [0, N)区間の値を返します
     /// @return 値
     /// @note 可換の場合 O(1)
-    /// @note でない場合 O(logN)
+    /// @note でない場合 O(log N)
     S all_prod() const {
         if constexpr (Commutative) return n ? seg[1] : e();
         else return prod(0, n);
@@ -83,7 +83,7 @@ struct SegmentTree {
     /// @param f 判定関数
     /// @return 右端のインデックス
     /// @pre f(e()) が true であること
-    /// @note O(logN)
+    /// @note O(log N)
     int max_right(int l, auto f) const {
         assert(f(e()));
         int i = n + l, w = 1;
@@ -107,7 +107,7 @@ struct SegmentTree {
     /// @param f 判定関数
     /// @return 左端のインデックス
     /// @pre f(e()) が true であること
-    /// @note O(logN)
+    /// @note O(log N)
     int min_left(int r, auto f) const {
         assert(f(e()));
         int i = n + r, w = 1;

@@ -17,7 +17,7 @@ struct SparseTable {
     /// @brief 配列 v で初期化
     /// @param v 配列
     /// @param f 二項演算
-    /// @note O(NlogN)
+    /// @note O(N log N)
     SparseTable(const vector<T> &v, op f) : n(v.size()), f(f) {
         log_table.resize(n + 1);
         for (int i = 2; i <= n; i++) {

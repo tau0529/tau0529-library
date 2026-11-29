@@ -54,7 +54,7 @@ struct UnionFind {
 
     /// @brief 連結成分に分けた情報を返す
     /// @return 連結成分に分けた情報を返す
-    /// @note O(Nα(N))
+    /// @note O(N α(N))
     vector<vector<int>> groups() {
         vector<vector<int>> res(L.size());
         for (int u = 0; u < (int)L.size(); u++) {
