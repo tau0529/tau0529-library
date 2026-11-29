@@ -103,27 +103,18 @@ title: Union-Find
 
 Union-Find
 
+基本ACLと同じ
+
 ## 仕様
 
-- `UnionFind(int n)`: n 個の要素で初期化（計算量: O(N)）
-  - `n`: 要素数
-- `int leader(int u)`: 頂点の根を返す（計算量: 償却 O(α(N))）
-  - `u`: 頂点のインデックス
-  - 戻り値: 根のインデックス
-- `bool merge(int u, int v)`: 2頂点をマージする（計算量: 償却 O(α(N))）
-  - `u`: 頂点1のインデックス
-  - `v`: 頂点2のインデックス
+- `UnionFind(int n)`: n 個の要素で初期化：O(N)
+- `int leader(int u)`: 頂点の根を返す：償却 O(α(N))
+- `bool merge(int u, int v)`: 2頂点をマージする：償却 O(α(N))
   - 戻り値: マージした場合 true
-- `bool same(int u, int v)`: 2頂点が同じ集合に属するか判定（計算量: 償却 O(α(N))）
-  - `u`: 頂点1のインデックス
-  - `v`: 頂点2のインデックス
-  - 戻り値: 同じ集合なら true
-- `int size(int u)`: 頂点 u の含まれる集合の要素数（計算量: 償却 O(α(N))）
-  - `u`: 頂点のインデックス
-  - 戻り値: 頂点の含まれる集合の要素数
-- `vector<vector<int>> groups()`: 連結成分に分けた情報を返す（計算量: O(Nα(N))）
-  - 戻り値: 連結成分に分けた情報を返す
+- `bool same(int u, int v)`: 2頂点が同じ集合に属するか判定：償却 O(α(N))
+- `int size(int u)`: 頂点 u の含まれる集合の要素数：償却 O(α(N))
+- `vector<vector<int>> groups()`: 連結成分に分けた情報を返す：O(Nα(N))
 
-## 参考文献
+## 提出結果
 
 - <https://judge.yosupo.jp/submission/411591>

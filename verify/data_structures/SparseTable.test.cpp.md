@@ -25,7 +25,8 @@ data:
     \n\n/// @brief SparseTable\n/// @tparam T \u578B\n/// @tparam op \u4E8C\u9805\u6F14\
     \u7B97\n/// @pre \u7D50\u5408\u5F8B\u3092\u6E80\u305F\u3057\u3066\u3001\u3079\u304D\
     \u7B49\u3067\u3042\u308B\u3053\u3068\n/// @see https://judge.yosupo.jp/submission/412288\n\
-    template <typename T, typename op>\nstruct SparseTable {\n    int n;\n    vector<int>\
+    /// @see https://info.atcoder.jp/entry/algorithm_lectures/sparse_table\ntemplate\
+    \ <typename T, typename op>\nstruct SparseTable {\n    int n;\n    vector<int>\
     \ log_table;\n    vector<vector<T>> table;\n    op f;\n\n    /// @brief \u914D\
     \u5217 v \u3067\u521D\u671F\u5316\n    /// @param v \u914D\u5217\n    /// @param\
     \ f \u4E8C\u9805\u6F14\u7B97\n    /// @note O(NlogN)\n    SparseTable(const vector<T>\
@@ -60,7 +61,7 @@ data:
   isVerificationFile: true
   path: verify/data_structures/SparseTable.test.cpp
   requiredBy: []
-  timestamp: '2026-11-28 15:24:45+09:00'
+  timestamp: '2026-11-29 14:31:52+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: verify/data_structures/SparseTable.test.cpp
