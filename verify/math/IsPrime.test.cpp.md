@@ -6,7 +6,7 @@ data:
     title: include/base.hpp
   - icon: ':heavy_check_mark:'
     path: include/math/IsPrime.hpp
-    title: "\u30DF\u30E9\u30FC\u30E9\u30D3\u30F3\u306E\u7D20\u6570\u5224\u5B9A"
+    title: IsPrime
   _extendedRequiredBy: []
   _extendedVerifiedWith: []
   _isVerificationFailed: false

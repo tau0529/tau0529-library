@@ -47,7 +47,7 @@ data:
     \ size(int u) {\n        return -L[leader(u)];\n    }\n\n    /// @brief \u9023\
     \u7D50\u6210\u5206\u306B\u5206\u3051\u305F\u60C5\u5831\u3092\u8FD4\u3059\n   \
     \ /// @return \u9023\u7D50\u6210\u5206\u306B\u5206\u3051\u305F\u60C5\u5831\u3092\
-    \u8FD4\u3059\n    /// @note O(N\u03B1(N))\n    vector<vector<int>> groups() {\n\
+    \u8FD4\u3059\n    /// @note O(N \u03B1(N))\n    vector<vector<int>> groups() {\n\
     \        vector<vector<int>> res(L.size());\n        for (int u = 0; u < (int)L.size();\
     \ u++) {\n            res[leader(u)].push_back(u);\n        }\n        vector<vector<int>>\
     \ ans;\n        for (auto &v : res) {\n            if (!v.empty()) ans.push_back(v);\n\
@@ -80,7 +80,7 @@ data:
     \ size(int u) {\n        return -L[leader(u)];\n    }\n\n    /// @brief \u9023\
     \u7D50\u6210\u5206\u306B\u5206\u3051\u305F\u60C5\u5831\u3092\u8FD4\u3059\n   \
     \ /// @return \u9023\u7D50\u6210\u5206\u306B\u5206\u3051\u305F\u60C5\u5831\u3092\
-    \u8FD4\u3059\n    /// @note O(N\u03B1(N))\n    vector<vector<int>> groups() {\n\
+    \u8FD4\u3059\n    /// @note O(N \u03B1(N))\n    vector<vector<int>> groups() {\n\
     \        vector<vector<int>> res(L.size());\n        for (int u = 0; u < (int)L.size();\
     \ u++) {\n            res[leader(u)].push_back(u);\n        }\n        vector<vector<int>>\
     \ ans;\n        for (auto &v : res) {\n            if (!v.empty()) ans.push_back(v);\n\
@@ -90,7 +90,7 @@ data:
   isVerificationFile: false
   path: include/data_structures/UnionFind.hpp
   requiredBy: []
-  timestamp: '2026-10-21 19:31:50+09:00'
+  timestamp: '2026-11-30 01:45:27+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
   - verify/data_structures/UnionFind.test.cpp

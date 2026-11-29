@@ -28,10 +28,10 @@ data:
     \ T, typename op>\nstruct SparseTable {\n    int n;\n    vector<int> log_table;\n\
     \    vector<vector<T>> table;\n    op f;\n\n    /// @brief \u914D\u5217 v \u3067\
     \u521D\u671F\u5316\n    /// @param v \u914D\u5217\n    /// @param f \u4E8C\u9805\
-    \u6F14\u7B97\n    /// @note O(NlogN)\n    SparseTable(const vector<T> &v, op f)\
-    \ : n(v.size()), f(f) {\n        log_table.resize(n + 1);\n        for (int i\
-    \ = 2; i <= n; i++) {\n            log_table[i] = log_table[i >> 1] + 1;\n   \
-    \     }\n        int k = n ? log_table[n] + 1 : 0;\n        table.resize(k);\n\
+    \u6F14\u7B97\n    /// @note O(N log N)\n    SparseTable(const vector<T> &v, op\
+    \ f) : n(v.size()), f(f) {\n        log_table.resize(n + 1);\n        for (int\
+    \ i = 2; i <= n; i++) {\n            log_table[i] = log_table[i >> 1] + 1;\n \
+    \       }\n        int k = n ? log_table[n] + 1 : 0;\n        table.resize(k);\n\
     \        if (!n) return;\n        table[0] = v;\n        for (int j = 0; j < k\
     \ - 1; j++) {\n            int len = 1 << (j + 1);\n            int m = n - len\
     \ + 1;\n            table[j + 1].resize(m);\n            for (int i = 0; i < m;\
@@ -49,10 +49,10 @@ data:
     template <typename T, typename op>\nstruct SparseTable {\n    int n;\n    vector<int>\
     \ log_table;\n    vector<vector<T>> table;\n    op f;\n\n    /// @brief \u914D\
     \u5217 v \u3067\u521D\u671F\u5316\n    /// @param v \u914D\u5217\n    /// @param\
-    \ f \u4E8C\u9805\u6F14\u7B97\n    /// @note O(NlogN)\n    SparseTable(const vector<T>\
-    \ &v, op f) : n(v.size()), f(f) {\n        log_table.resize(n + 1);\n        for\
-    \ (int i = 2; i <= n; i++) {\n            log_table[i] = log_table[i >> 1] + 1;\n\
-    \        }\n        int k = n ? log_table[n] + 1 : 0;\n        table.resize(k);\n\
+    \ f \u4E8C\u9805\u6F14\u7B97\n    /// @note O(N log N)\n    SparseTable(const\
+    \ vector<T> &v, op f) : n(v.size()), f(f) {\n        log_table.resize(n + 1);\n\
+    \        for (int i = 2; i <= n; i++) {\n            log_table[i] = log_table[i\
+    \ >> 1] + 1;\n        }\n        int k = n ? log_table[n] + 1 : 0;\n        table.resize(k);\n\
     \        if (!n) return;\n        table[0] = v;\n        for (int j = 0; j < k\
     \ - 1; j++) {\n            int len = 1 << (j + 1);\n            int m = n - len\
     \ + 1;\n            table[j + 1].resize(m);\n            for (int i = 0; i < m;\
@@ -68,7 +68,7 @@ data:
   isVerificationFile: false
   path: include/data_structures/SparseTable.hpp
   requiredBy: []
-  timestamp: '2026-11-29 14:31:52+09:00'
+  timestamp: '2026-11-30 01:45:27+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
   - verify/data_structures/SparseTable.test.cpp

@@ -19,13 +19,13 @@ data:
     title: "a \u306E b \u4E57"
   - icon: ':warning:'
     path: include/math/Eratosthenes.hpp
-    title: "\u30A8\u30E9\u30C8\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
+    title: Eratosthenes
   - icon: ':warning:'
     path: include/math/Factorization.hpp
     title: "\u7D20\u56E0\u6570\u5206\u89E3"
   - icon: ':heavy_check_mark:'
     path: include/math/IsPrime.hpp
-    title: "\u30DF\u30E9\u30FC\u30E9\u30D3\u30F3\u306E\u7D20\u6570\u5224\u5B9A"
+    title: IsPrime
   - icon: ':heavy_check_mark:'
     path: include/math/ModMath.hpp
     title: "mod\u4E0A\u306E\u8A08\u7B97"

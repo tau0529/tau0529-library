@@ -66,7 +66,7 @@ data:
     \  assert(same(u, v));\n        return potential(v) - potential(u);\n    }\n\n\
     \    /// @brief \u9023\u7D50\u6210\u5206\u306B\u5206\u3051\u305F\u60C5\u5831\u3092\
     \u8FD4\u3059\n    /// @return \u9023\u7D50\u6210\u5206\u306B\u5206\u3051\u305F\
-    \u60C5\u5831\u3092\u8FD4\u3059\n    /// @note O(N\u03B1(N))\n    vector<vector<int>>\
+    \u60C5\u5831\u3092\u8FD4\u3059\n    /// @note O(N \u03B1(N))\n    vector<vector<int>>\
     \ groups() {\n        vector<vector<int>> res(L.size());\n        for (int u =\
     \ 0; u < (int)L.size(); u++) {\n            res[leader(u)].push_back(u);\n   \
     \     }\n        vector<vector<int>> ans;\n        for (auto &v : res) {\n   \
@@ -93,7 +93,7 @@ data:
   isVerificationFile: true
   path: verify/data_structures/WeightedUnionFind.test.cpp
   requiredBy: []
-  timestamp: '2026-11-28 15:09:48+09:00'
+  timestamp: '2026-11-30 01:45:27+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: verify/data_structures/WeightedUnionFind.test.cpp

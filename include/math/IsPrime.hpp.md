@@ -63,8 +63,22 @@ data:
   - verify/math/IsPrime.test.cpp
 documentation_of: include/math/IsPrime.hpp
 layout: document
-redirect_from:
-- /library/include/math/IsPrime.hpp
-- /library/include/math/IsPrime.hpp.html
-title: "\u30DF\u30E9\u30FC\u30E9\u30D3\u30F3\u306E\u7D20\u6570\u5224\u5B9A"
+title: IsPrime
 ---
+
+## 概要
+
+ミラーラビンの素数判定
+
+## 仕様
+
+- `bool is_prime(int64_t n)`: ミラーラビンの素数判定：O(log n)
+  - 戻り値: 素数なら true
+
+## 提出結果
+
+- <https://judge.yosupo.jp/submission/412833>
+
+## 参考文献
+
+- <https://drken1215.hatenablog.com/entry/2023/05/23/233000>
