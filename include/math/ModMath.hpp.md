@@ -9,6 +9,9 @@ data:
   - icon: ':heavy_check_mark:'
     path: verify/math/ModMath.test.cpp
     title: verify/math/ModMath.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/math/ModMath_multinomial.test.cpp
+    title: verify/math/ModMath_multinomial.test.cpp
   _isVerificationFailed: false
   _pathExtension: hpp
   _verificationStatusIcon: ':heavy_check_mark:'
@@ -134,6 +137,7 @@ data:
   timestamp: '2026-10-23 22:46:58+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
+  - verify/math/ModMath_multinomial.test.cpp
   - verify/math/ModMath.test.cpp
 documentation_of: include/math/ModMath.hpp
 layout: document
@@ -146,7 +150,7 @@ title: "ModMath(\u6570\u5B66\u95A2\u9023\u306E\u4E8B\u524D\u8A08\u7B97\u3092\u30
 mod上のnCrなどの数学関連
 
 - 前提: mod は素数
-- 備考: 大体 3e7 の構築が1秒です オーダーとしては変わらないが最初に全部構築したほうが早い
+- 備考: 大体 3e7 の構築が1秒です オーダーは変わらないが最初に全部構築したほうが早い
 
 ## 仕様
 
@@ -168,5 +172,5 @@ mod上のnCrなどの数学関連
   - 前提: n >= 0
 - `int64_t nHr(int n, int r)`: nHr: $O(1)$（非拡張時）✔
   - 前提: n >= 0, r >= 0
-- `int64_t multinomial(const vector<T> &v)`: 多項係数: $O(|v|)$（非拡張時）✗
+- `int64_t multinomial(const vector<T> &v)`: 多項係数: $O(|v|)$（非拡張時）✔
   - 前提: すべての項は0以上であること

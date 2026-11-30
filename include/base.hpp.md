@@ -70,6 +70,9 @@ data:
   - icon: ':heavy_check_mark:'
     path: verify/math/ModMath.test.cpp
     title: verify/math/ModMath.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/math/ModMath_multinomial.test.cpp
+    title: verify/math/ModMath_multinomial.test.cpp
   _isVerificationFailed: false
   _pathExtension: hpp
   _verificationStatusIcon: ':heavy_check_mark:'
@@ -107,6 +110,7 @@ data:
   - verify/math/BaseMath_nPr.test.cpp
   - verify/math/BaseMath_power.test.cpp
   - verify/math/Factorization.test.cpp
+  - verify/math/ModMath_multinomial.test.cpp
   - verify/math/BaseMath_nCr.test.cpp
   - verify/math/ModMath.test.cpp
   - verify/math/IsPrime.test.cpp

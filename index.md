@@ -82,5 +82,8 @@ data:
     - icon: ':heavy_check_mark:'
       path: verify/math/ModMath.test.cpp
       title: verify/math/ModMath.test.cpp
+    - icon: ':heavy_check_mark:'
+      path: verify/math/ModMath_multinomial.test.cpp
+      title: verify/math/ModMath_multinomial.test.cpp
 layout: toppage
 ---
