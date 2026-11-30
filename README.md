@@ -12,6 +12,6 @@
 | SparseTable | ✔ |
 | BaseMath | 3/9 |
 | ModMath | ✔ |
-| Factorization | 3/5 |
+| Factorization | 4/5 |
 | IsPrime | ✔ |
 | Eratosthenes | ✔ |

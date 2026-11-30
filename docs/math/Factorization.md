@@ -18,5 +18,5 @@ documentation_of: ../../include/math/Factorization.hpp
   - 前提: n >= 1
 - `vector<int64_t> divisors(int64_t n)`: 約数列挙: $O(\sqrt{N})$ ✔
   - 前提: n >= 1
-- `int64_t divisor_count(int64_t n)`: 約数の個数: $O(\sqrt{N})$ ✗
+- `int64_t divisor_count(int64_t n)`: 約数の個数: $O(\sqrt{N})$ ✔
   - 前提: n >= 1
