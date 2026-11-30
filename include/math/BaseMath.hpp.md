@@ -140,8 +140,8 @@ data:
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
   - verify/math/BaseMath_nPr.test.cpp
-  - verify/math/BaseMath_power.test.cpp
   - verify/math/BaseMath_nCr.test.cpp
+  - verify/math/BaseMath_power.test.cpp
 documentation_of: include/math/BaseMath.hpp
 layout: document
 title: BaseMath

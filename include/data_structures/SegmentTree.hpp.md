@@ -148,9 +148,9 @@ data:
   timestamp: '2026-11-30 01:45:27+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
+  - verify/data_structures/SegmentTree_ctor.test.cpp
   - verify/data_structures/SegmentTree.test.cpp
   - verify/data_structures/SegmentTree_all_prod.test.cpp
-  - verify/data_structures/SegmentTree_ctor.test.cpp
 documentation_of: include/data_structures/SegmentTree.hpp
 layout: document
 title: SegmentTree
