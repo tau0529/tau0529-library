@@ -35,6 +35,12 @@ data:
     path: verify/data_structures/SegmentTree.test.cpp
     title: verify/data_structures/SegmentTree.test.cpp
   - icon: ':heavy_check_mark:'
+    path: verify/data_structures/SegmentTree_all_prod.test.cpp
+    title: verify/data_structures/SegmentTree_all_prod.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/data_structures/SegmentTree_ctor.test.cpp
+    title: verify/data_structures/SegmentTree_ctor.test.cpp
+  - icon: ':heavy_check_mark:'
     path: verify/data_structures/SparseTable.test.cpp
     title: verify/data_structures/SparseTable.test.cpp
   - icon: ':heavy_check_mark:'
@@ -92,9 +98,11 @@ data:
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
   - verify/data_structures/SegmentTree.test.cpp
+  - verify/data_structures/SegmentTree_all_prod.test.cpp
   - verify/data_structures/WeightedUnionFind.test.cpp
   - verify/data_structures/SparseTable.test.cpp
   - verify/data_structures/UnionFind.test.cpp
+  - verify/data_structures/SegmentTree_ctor.test.cpp
   - verify/math/Eratosthenes.test.cpp
   - verify/math/BaseMath_nPr.test.cpp
   - verify/math/BaseMath_power.test.cpp

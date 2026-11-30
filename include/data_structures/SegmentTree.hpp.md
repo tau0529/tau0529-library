@@ -9,6 +9,12 @@ data:
   - icon: ':heavy_check_mark:'
     path: verify/data_structures/SegmentTree.test.cpp
     title: verify/data_structures/SegmentTree.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/data_structures/SegmentTree_all_prod.test.cpp
+    title: verify/data_structures/SegmentTree_all_prod.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/data_structures/SegmentTree_ctor.test.cpp
+    title: verify/data_structures/SegmentTree_ctor.test.cpp
   _isVerificationFailed: false
   _pathExtension: hpp
   _verificationStatusIcon: ':heavy_check_mark:'
@@ -143,6 +149,8 @@ data:
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
   - verify/data_structures/SegmentTree.test.cpp
+  - verify/data_structures/SegmentTree_all_prod.test.cpp
+  - verify/data_structures/SegmentTree_ctor.test.cpp
 documentation_of: include/data_structures/SegmentTree.hpp
 layout: document
 title: SegmentTree
@@ -163,13 +171,13 @@ tatyamさんの記事を参考に作った配列の長さが2Nに抑えられた
 
 ## 仕様
 
-- `SegmentTree(int n)`: n 個の要素で初期化: $O(N)$ ✗
+- `SegmentTree(int n)`: n 個の要素で初期化: $O(N)$ ✔
 - `SegmentTree(const vector<S> &v)`: 配列 v で初期化: $O(N)$ ✔
 - `void set(int i, S x)`: i 番目に x を代入: $O(\log N)$ ✔
 - `S get(int i) const`: i 番目の値を取得: $O(1)$ ✔
 - `S operator[](int i) const`: i 番目の値を取得: $O(1)$ ✗
 - `S prod(int l, int r) const`: $[l, r)$ 区間の値を返す: $O(\log N)$ ✔
-- `S all_prod() const`: $[0, N)$ 区間の値を返す: 可換の場合 $O(1)$、でない場合 $O(\log N)$ ✗
+- `S all_prod() const`: $[0, N)$ 区間の値を返す: 可換の場合 $O(1)$、でない場合 $O(\log N)$ ✔
 - `int max_right(int l, auto f) const`: 左端 l を固定し、判定結果が true から false に変わる境界の1つを返す: $O(\log N)$ ✗
   - 前提: f(e()) が true であること
 - `int min_left(int r, auto f) const`: 右端 r を固定し、判定結果が true から false に変わる境界の1つを返す: $O(\log N)$ ✗
