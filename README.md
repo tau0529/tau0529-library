@@ -12,8 +12,6 @@
 | SparseTable | ✔ |
 | BaseMath | 3/9 |
 | ModMath | ✔ |
-| Factorization | 2/5 |
+| Factorization | 3/5 |
 | IsPrime | ✔ |
 | Eratosthenes | ✔ |
-
-全体: 32/43 関数
