@@ -14,8 +14,8 @@ Algorithm Lecturesの記事をベースに作ったSparseTable
 
 ## 仕様
 
-- `SparseTable(const vector<T> &v, op f)`: 配列 v で初期化: $O(N \log N)$
-- `T prod(int l, int r) const`: $[l, r)$ 区間の値を返す: $O(1)$
+- `SparseTable(const vector<T> &v, op f)`: 配列 v で初期化: $O(N \log N)$ ✔
+- `T prod(int l, int r) const`: $[l, r)$ 区間の値を返す: $O(1)$ ✔
 
 ## 提出結果
 
