@@ -5,10 +5,13 @@ data:
     path: include/base.hpp
     title: include/base.hpp
   _extendedRequiredBy: []
-  _extendedVerifiedWith: []
+  _extendedVerifiedWith:
+  - icon: ':heavy_check_mark:'
+    path: verify/math/Factorization.test.cpp
+    title: verify/math/Factorization.test.cpp
   _isVerificationFailed: false
   _pathExtension: hpp
-  _verificationStatusIcon: ':warning:'
+  _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     document_title: "\u7D20\u56E0\u6570\u5206\u89E3"
     links: []
@@ -73,8 +76,9 @@ data:
   path: include/math/Factorization.hpp
   requiredBy: []
   timestamp: '2026-11-28 14:57:56+09:00'
-  verificationStatus: LIBRARY_NO_TESTS
-  verifiedWith: []
+  verificationStatus: LIBRARY_ALL_AC
+  verifiedWith:
+  - verify/math/Factorization.test.cpp
 documentation_of: include/math/Factorization.hpp
 layout: document
 title: "\u7D20\u56E0\u6570\u5206\u89E3\u30A2\u30EB\u30B4\u30EA\u30BA\u30E0"
@@ -86,10 +90,10 @@ title: "\u7D20\u56E0\u6570\u5206\u89E3\u30A2\u30EB\u30B4\u30EA\u30BA\u30E0"
 
 ## 仕様
 
-- `vector<pair<int64_t, int64_t>> factorize(int64_t n)`: 素因数分解: $O(\sqrt{N})$ ✗
+- `vector<pair<int64_t, int64_t>> factorize(int64_t n)`: 素因数分解: $O(\sqrt{N})$ ✔
   - 戻り値: 素数と指数の組を返す
   - 前提: n >= 1
-- `vector<int64_t> factors(int64_t n)`: 素因数全列挙（重複あり）: $O(\sqrt{N})$ ✗
+- `vector<int64_t> factors(int64_t n)`: 素因数全列挙（重複あり）: $O(\sqrt{N})$ ✔
   - 前提: n >= 1
 - `int64_t factor_count(int64_t n)`: 素因数の個数（重複あり）: $O(\sqrt{N})$ ✗
   - 前提: n >= 1
