@@ -5,10 +5,13 @@ data:
     path: include/base.hpp
     title: include/base.hpp
   _extendedRequiredBy: []
-  _extendedVerifiedWith: []
+  _extendedVerifiedWith:
+  - icon: ':heavy_check_mark:'
+    path: verify/math/Eratosthenes.test.cpp
+    title: verify/math/Eratosthenes.test.cpp
   _isVerificationFailed: false
   _pathExtension: hpp
-  _verificationStatusIcon: ':warning:'
+  _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     document_title: "\u30A8\u30E9\u30C8\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
     links:
@@ -53,8 +56,9 @@ data:
   path: include/math/Eratosthenes.hpp
   requiredBy: []
   timestamp: '2026-11-30 01:55:11+09:00'
-  verificationStatus: LIBRARY_NO_TESTS
-  verifiedWith: []
+  verificationStatus: LIBRARY_ALL_AC
+  verifiedWith:
+  - verify/math/Eratosthenes.test.cpp
 documentation_of: include/math/Eratosthenes.hpp
 layout: document
 title: "\u30A8\u30E9\u30C8\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
@@ -66,10 +70,10 @@ title: "\u30A8\u30E9\u30C8\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
 
 ## 仕様
 
-- `vector<bool> eratosthenes(int64_t n)`: エラトステネスの篩: $O(N \log \log N)$ ✗
+- `vector<bool> eratosthenes(int64_t n)`: エラトステネスの篩: $O(N \log \log N)$ ✔
   - 戻り値: n 以下の値が素数であるかのbool値リスト
   - 前提: n >= 0
-- `vector<int64_t> prime_list(int64_t n)`: 素数リスト: $O(N \log \log N)$ ✗
+- `vector<int64_t> prime_list(int64_t n)`: 素数リスト: $O(N \log \log N)$ ✔
   - 戻り値: n 以下の素数一覧
   - 前提: n >= 0
 

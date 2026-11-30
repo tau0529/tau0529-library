@@ -25,7 +25,7 @@ data:
     - icon: ':warning:'
       path: include/math/BaseMath.hpp
       title: BaseMath
-    - icon: ':warning:'
+    - icon: ':heavy_check_mark:'
       path: include/math/Eratosthenes.hpp
       title: "\u30A8\u30E9\u30C8\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
     - icon: ':warning:'
@@ -55,6 +55,9 @@ data:
       title: verify/data_structures/WeightedUnionFind.test.cpp
   - name: verify/math
     pages:
+    - icon: ':heavy_check_mark:'
+      path: verify/math/Eratosthenes.test.cpp
+      title: verify/math/Eratosthenes.test.cpp
     - icon: ':heavy_check_mark:'
       path: verify/math/IsPrime.test.cpp
       title: verify/math/IsPrime.test.cpp
