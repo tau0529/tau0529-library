@@ -14,7 +14,7 @@ data:
   - icon: ':heavy_check_mark:'
     path: include/data_structures/WeightedUnionFind.hpp
     title: "\u91CD\u307F\u4ED8\u304DUnion-Find"
-  - icon: ':warning:'
+  - icon: ':heavy_check_mark:'
     path: include/math/BaseMath.hpp
     title: BaseMath
   - icon: ':heavy_check_mark:'
@@ -43,6 +43,15 @@ data:
   - icon: ':heavy_check_mark:'
     path: verify/data_structures/WeightedUnionFind.test.cpp
     title: verify/data_structures/WeightedUnionFind.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/math/BaseMath_nCr.test.cpp
+    title: verify/math/BaseMath_nCr.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/math/BaseMath_nPr.test.cpp
+    title: verify/math/BaseMath_nPr.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/math/BaseMath_power.test.cpp
+    title: verify/math/BaseMath_power.test.cpp
   - icon: ':heavy_check_mark:'
     path: verify/math/Eratosthenes.test.cpp
     title: verify/math/Eratosthenes.test.cpp
@@ -87,7 +96,10 @@ data:
   - verify/data_structures/SparseTable.test.cpp
   - verify/data_structures/UnionFind.test.cpp
   - verify/math/Eratosthenes.test.cpp
+  - verify/math/BaseMath_nPr.test.cpp
+  - verify/math/BaseMath_power.test.cpp
   - verify/math/Factorization.test.cpp
+  - verify/math/BaseMath_nCr.test.cpp
   - verify/math/ModMath.test.cpp
   - verify/math/IsPrime.test.cpp
 documentation_of: include/base.hpp

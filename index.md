@@ -22,7 +22,7 @@ data:
       title: "\u91CD\u307F\u4ED8\u304DUnion-Find"
   - name: include/math
     pages:
-    - icon: ':warning:'
+    - icon: ':heavy_check_mark:'
       path: include/math/BaseMath.hpp
       title: BaseMath
     - icon: ':heavy_check_mark:'
@@ -55,6 +55,15 @@ data:
       title: verify/data_structures/WeightedUnionFind.test.cpp
   - name: verify/math
     pages:
+    - icon: ':heavy_check_mark:'
+      path: verify/math/BaseMath_nCr.test.cpp
+      title: verify/math/BaseMath_nCr.test.cpp
+    - icon: ':heavy_check_mark:'
+      path: verify/math/BaseMath_nPr.test.cpp
+      title: verify/math/BaseMath_nPr.test.cpp
+    - icon: ':heavy_check_mark:'
+      path: verify/math/BaseMath_power.test.cpp
+      title: verify/math/BaseMath_power.test.cpp
     - icon: ':heavy_check_mark:'
       path: verify/math/Eratosthenes.test.cpp
       title: verify/math/Eratosthenes.test.cpp

@@ -5,10 +5,19 @@ data:
     path: include/base.hpp
     title: include/base.hpp
   _extendedRequiredBy: []
-  _extendedVerifiedWith: []
+  _extendedVerifiedWith:
+  - icon: ':heavy_check_mark:'
+    path: verify/math/BaseMath_nCr.test.cpp
+    title: verify/math/BaseMath_nCr.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/math/BaseMath_nPr.test.cpp
+    title: verify/math/BaseMath_nPr.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/math/BaseMath_power.test.cpp
+    title: verify/math/BaseMath_power.test.cpp
   _isVerificationFailed: false
   _pathExtension: hpp
-  _verificationStatusIcon: ':warning:'
+  _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     document_title: "a \u306E b \u4E57"
     links: []
@@ -128,8 +137,11 @@ data:
   path: include/math/BaseMath.hpp
   requiredBy: []
   timestamp: '2026-10-23 00:14:44+09:00'
-  verificationStatus: LIBRARY_NO_TESTS
-  verifiedWith: []
+  verificationStatus: LIBRARY_ALL_AC
+  verifiedWith:
+  - verify/math/BaseMath_nPr.test.cpp
+  - verify/math/BaseMath_power.test.cpp
+  - verify/math/BaseMath_nCr.test.cpp
 documentation_of: include/math/BaseMath.hpp
 layout: document
 title: BaseMath
@@ -150,13 +162,13 @@ title: BaseMath
 - `int64_t nPr(int64_t n, int64_t r)`: 愚直な nPr: $O(r)$ ✗
   - 前提: n >= 0, r >= 0
 - `int64_t nCr(int64_t n, int64_t r)`: 愚直な nCr: $O(\min(r, N - r))$ ✗
-- `int64_t power(int64_t a, int64_t b, int64_t mod)`: mod上の a の b 乗: $O(\log b)$ ✗
+- `int64_t power(int64_t a, int64_t b, int64_t mod)`: mod上の a の b 乗: $O(\log b)$ ✔
   - 前提: b >= 0, mod > 0
 - `int64_t factorial(int64_t n, int64_t mod)`: mod上の階乗: $O(N)$ ✗
   - 前提: n >= 0, mod > 0
-- `int64_t nPr(int64_t n, int64_t r, int64_t mod)`: mod上の愚直な nPr: $O(r)$ ✗
+- `int64_t nPr(int64_t n, int64_t r, int64_t mod)`: mod上の愚直な nPr: $O(r)$ ✔
   - 前提: n >= 0, mod > 0
-- `int64_t nCr(int64_t n, int64_t r, int64_t mod)`: mod上の愚直な nCr: $O(\min(r, N - r) + \log \mathrm{mod})$ ✗
+- `int64_t nCr(int64_t n, int64_t r, int64_t mod)`: mod上の愚直な nCr: $O(\min(r, N - r) + \log \mathrm{mod})$ ✔
   - 前提: mod は素数、r < mod
 - `int64_t digit(int64_t x, int k)`: 10進数の右から k 桁目を返す: $O(k)$ ✗
   - 前提: x >= 0, k >= 0
