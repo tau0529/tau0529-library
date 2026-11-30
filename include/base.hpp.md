@@ -65,6 +65,9 @@ data:
     path: verify/math/Factorization.test.cpp
     title: verify/math/Factorization.test.cpp
   - icon: ':heavy_check_mark:'
+    path: verify/math/Factorization_divisors.test.cpp
+    title: verify/math/Factorization_divisors.test.cpp
+  - icon: ':heavy_check_mark:'
     path: verify/math/IsPrime.test.cpp
     title: verify/math/IsPrime.test.cpp
   - icon: ':heavy_check_mark:'
@@ -88,32 +91,33 @@ data:
   isVerificationFile: false
   path: include/base.hpp
   requiredBy:
-  - include/data_structures/SegmentTree.hpp
   - include/data_structures/UnionFind.hpp
-  - include/data_structures/WeightedUnionFind.hpp
   - include/data_structures/SparseTable.hpp
+  - include/data_structures/SegmentTree.hpp
+  - include/data_structures/WeightedUnionFind.hpp
   - include/math/BaseMath.hpp
   - include/math/Eratosthenes.hpp
-  - include/math/Factorization.hpp
   - include/math/IsPrime.hpp
+  - include/math/Factorization.hpp
   - include/math/ModMath.hpp
   timestamp: '2026-10-21 19:31:50+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
-  - verify/data_structures/SegmentTree_ctor.test.cpp
   - verify/data_structures/SegmentTree.test.cpp
   - verify/data_structures/SegmentTree_all_prod.test.cpp
-  - verify/data_structures/UnionFind.test.cpp
   - verify/data_structures/WeightedUnionFind.test.cpp
   - verify/data_structures/SparseTable.test.cpp
-  - verify/math/BaseMath_nPr.test.cpp
-  - verify/math/BaseMath_nCr.test.cpp
-  - verify/math/ModMath_multinomial.test.cpp
-  - verify/math/ModMath.test.cpp
-  - verify/math/Factorization.test.cpp
-  - verify/math/IsPrime.test.cpp
+  - verify/data_structures/UnionFind.test.cpp
+  - verify/data_structures/SegmentTree_ctor.test.cpp
   - verify/math/Eratosthenes.test.cpp
+  - verify/math/BaseMath_nPr.test.cpp
   - verify/math/BaseMath_power.test.cpp
+  - verify/math/Factorization.test.cpp
+  - verify/math/ModMath_multinomial.test.cpp
+  - verify/math/BaseMath_nCr.test.cpp
+  - verify/math/ModMath.test.cpp
+  - verify/math/IsPrime.test.cpp
+  - verify/math/Factorization_divisors.test.cpp
 documentation_of: include/base.hpp
 layout: document
 redirect_from:

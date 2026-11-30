@@ -9,6 +9,9 @@ data:
   - icon: ':heavy_check_mark:'
     path: verify/math/Factorization.test.cpp
     title: verify/math/Factorization.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/math/Factorization_divisors.test.cpp
+    title: verify/math/Factorization_divisors.test.cpp
   _isVerificationFailed: false
   _pathExtension: hpp
   _verificationStatusIcon: ':heavy_check_mark:'
@@ -79,6 +82,7 @@ data:
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
   - verify/math/Factorization.test.cpp
+  - verify/math/Factorization_divisors.test.cpp
 documentation_of: include/math/Factorization.hpp
 layout: document
 title: "\u7D20\u56E0\u6570\u5206\u89E3\u30A2\u30EB\u30B4\u30EA\u30BA\u30E0"
@@ -97,7 +101,7 @@ title: "\u7D20\u56E0\u6570\u5206\u89E3\u30A2\u30EB\u30B4\u30EA\u30BA\u30E0"
   - 前提: n >= 1
 - `int64_t factor_count(int64_t n)`: 素因数の個数（重複あり）: $O(\sqrt{N})$ ✗
   - 前提: n >= 1
-- `vector<int64_t> divisors(int64_t n)`: 約数列挙: $O(\sqrt{N})$ ✗
+- `vector<int64_t> divisors(int64_t n)`: 約数列挙: $O(\sqrt{N})$ ✔
   - 前提: n >= 1
 - `int64_t divisor_count(int64_t n)`: 約数の個数: $O(\sqrt{N})$ ✗
   - 前提: n >= 1
