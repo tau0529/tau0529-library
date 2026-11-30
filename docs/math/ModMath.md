@@ -8,7 +8,7 @@ documentation_of: ../../include/math/ModMath.hpp
 mod上のnCrなどの数学関連
 
 - 前提: mod は素数
-- 備考: 大体 3e7 の構築が1秒です オーダーとしては変わらないが最初に全部構築したほうが早い
+- 備考: 大体 3e7 の構築が1秒です オーダーは変わらないが最初に全部構築したほうが早い
 
 ## 仕様
 
@@ -30,5 +30,5 @@ mod上のnCrなどの数学関連
   - 前提: n >= 0
 - `int64_t nHr(int n, int r)`: nHr: $O(1)$（非拡張時）✔
   - 前提: n >= 0, r >= 0
-- `int64_t multinomial(const vector<T> &v)`: 多項係数: $O(|v|)$（非拡張時）✗
+- `int64_t multinomial(const vector<T> &v)`: 多項係数: $O(|v|)$（非拡張時）✔
   - 前提: すべての項は0以上であること
