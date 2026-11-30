@@ -27,7 +27,7 @@ data:
       title: BaseMath
     - icon: ':warning:'
       path: include/math/Eratosthenes.hpp
-      title: "\u30A8\u30C8\u30E9\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
+      title: "\u30A8\u30E9\u30C8\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
     - icon: ':warning:'
       path: include/math/Factorization.hpp
       title: "\u7D20\u56E0\u6570\u5206\u89E3\u30A2\u30EB\u30B4\u30EA\u30BA\u30E0"

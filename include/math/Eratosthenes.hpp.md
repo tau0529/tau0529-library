@@ -57,7 +57,7 @@ data:
   verifiedWith: []
 documentation_of: include/math/Eratosthenes.hpp
 layout: document
-title: "\u30A8\u30C8\u30E9\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
+title: "\u30A8\u30E9\u30C8\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
 ---
 
 ## 概要
@@ -66,10 +66,10 @@ title: "\u30A8\u30C8\u30E9\u30B9\u30C6\u30CD\u30B9\u306E\u7BE9"
 
 ## 仕様
 
-- `vector<bool> eratosthenes(int64_t n)`: エラトステネスの篩: $O(N \log \log N)$
+- `vector<bool> eratosthenes(int64_t n)`: エラトステネスの篩: $O(N \log \log N)$ ✗
   - 戻り値: n 以下の値が素数であるかのbool値リスト
   - 前提: n >= 0
-- `vector<int64_t> prime_list(int64_t n)`: 素数リスト: $O(N \log \log N)$
+- `vector<int64_t> prime_list(int64_t n)`: 素数リスト: $O(N \log \log N)$ ✗
   - 戻り値: n 以下の素数一覧
   - 前提: n >= 0
 
