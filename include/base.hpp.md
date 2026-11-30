@@ -65,6 +65,9 @@ data:
     path: verify/math/Factorization.test.cpp
     title: verify/math/Factorization.test.cpp
   - icon: ':heavy_check_mark:'
+    path: verify/math/Factorization_divisor_count.test.cpp
+    title: verify/math/Factorization_divisor_count.test.cpp
+  - icon: ':heavy_check_mark:'
     path: verify/math/Factorization_divisors.test.cpp
     title: verify/math/Factorization_divisors.test.cpp
   - icon: ':heavy_check_mark:'
@@ -118,6 +121,7 @@ data:
   - verify/math/ModMath.test.cpp
   - verify/math/IsPrime.test.cpp
   - verify/math/Factorization_divisors.test.cpp
+  - verify/math/Factorization_divisor_count.test.cpp
 documentation_of: include/base.hpp
 layout: document
 redirect_from:
