@@ -4,6 +4,7 @@
 "verify/data_structures/UnionFind.test.cpp": "2026-11-30 01:45:27 +0900",
 "verify/data_structures/WeightedUnionFind.test.cpp": "2026-11-30 01:45:27 +0900",
 "verify/math/Eratosthenes.test.cpp": "2026-11-30 15:27:03 +0900",
+"verify/math/Factorization.test.cpp": "2026-11-30 15:35:04 +0900",
 "verify/math/IsPrime.test.cpp": "2026-11-30 01:55:04 +0900",
 "verify/math/ModMath.test.cpp": "2026-11-28 18:10:15 +0900"
 }
