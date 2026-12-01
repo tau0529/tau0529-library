@@ -15,3 +15,4 @@
 | Factorization | 4/5 |
 | IsPrime | ✔ |
 | Eratosthenes | ✔ |
+| LinearSieve | 3//9 |
