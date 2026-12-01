@@ -14,11 +14,11 @@ data:
   _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     '*NOT_SPECIAL_COMMENTS*': ''
-    PROBLEM: http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_A
+    PROBLEM: https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_A
     links:
-    - http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_A
+    - https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_A
   bundledCode: "#line 1 \"verify/math/Factorization.test.cpp\"\n#define PROBLEM \"\
-    http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_A\"\n#line 2 \"\
+    https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_A\"\n#line 2 \"\
     include/base.hpp\"\n\n#include <bits/stdc++.h>\nusing namespace std;\n\n#if __has_include(<atcoder/all>)\n\
     \    #include <atcoder/all>\n    using namespace atcoder;\n    #define HAS_ACL\
     \ 1\n#else\n    #define HAS_ACL 0\n#endif\n#line 3 \"include/math/Factorization.hpp\"\
@@ -50,7 +50,7 @@ data:
     \n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n\
     \    int N; cin >> N;\n    cout << N << ':';\n    for (auto x : factors(N)) cout\
     \ << ' ' << x;\n    cout << '\\n';\n}\n"
-  code: "#define PROBLEM \"http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_A\"\
+  code: "#define PROBLEM \"https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_A\"\
     \n#include \"../../include/math/Factorization.hpp\"\n\nint main() {\n    ios::sync_with_stdio(false);\n\
     \    cin.tie(nullptr);\n\n    int N; cin >> N;\n    cout << N << ':';\n    for\
     \ (auto x : factors(N)) cout << ' ' << x;\n    cout << '\\n';\n}"
@@ -60,7 +60,7 @@ data:
   isVerificationFile: true
   path: verify/math/Factorization.test.cpp
   requiredBy: []
-  timestamp: '2026-11-30 15:35:04+09:00'
+  timestamp: '2026-12-02 01:18:10+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: verify/math/Factorization.test.cpp

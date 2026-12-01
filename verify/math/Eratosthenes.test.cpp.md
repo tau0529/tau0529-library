@@ -14,11 +14,11 @@ data:
   _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     '*NOT_SPECIAL_COMMENTS*': ''
-    PROBLEM: http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0009
+    PROBLEM: https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0009
     links:
-    - http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0009
+    - https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0009
   bundledCode: "#line 1 \"verify/math/Eratosthenes.test.cpp\"\n#define PROBLEM \"\
-    http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0009\"\n#line 2 \"include/base.hpp\"\
+    https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0009\"\n#line 2 \"include/base.hpp\"\
     \n\n#include <bits/stdc++.h>\nusing namespace std;\n\n#if __has_include(<atcoder/all>)\n\
     \    #include <atcoder/all>\n    using namespace atcoder;\n    #define HAS_ACL\
     \ 1\n#else\n    #define HAS_ACL 0\n#endif\n#line 3 \"include/math/Eratosthenes.hpp\"\
@@ -41,7 +41,7 @@ data:
     \    cin.tie(nullptr);\n\n    int N;\n    vector<int> L;\n    while (cin >> N)\
     \ L.push_back(N);\n    for (auto x : L) {\n        cout << prime_list(x).size()\
     \ << '\\n';\n    }\n}\n"
-  code: "#define PROBLEM \"http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0009\"\
+  code: "#define PROBLEM \"https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=0009\"\
     \n#include \"../../include/math/Eratosthenes.hpp\"\n\nint main() {\n    ios::sync_with_stdio(false);\n\
     \    cin.tie(nullptr);\n\n    int N;\n    vector<int> L;\n    while (cin >> N)\
     \ L.push_back(N);\n    for (auto x : L) {\n        cout << prime_list(x).size()\
@@ -52,7 +52,7 @@ data:
   isVerificationFile: true
   path: verify/math/Eratosthenes.test.cpp
   requiredBy: []
-  timestamp: '2026-11-30 15:27:03+09:00'
+  timestamp: '2026-12-02 01:18:10+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: verify/math/Eratosthenes.test.cpp

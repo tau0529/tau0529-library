@@ -14,11 +14,11 @@ data:
   _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     '*NOT_SPECIAL_COMMENTS*': ''
-    PROBLEM: http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_A
+    PROBLEM: https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_A
     links:
-    - http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_A
+    - https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_A
   bundledCode: "#line 1 \"verify/data_structures/SegmentTree_ctor.test.cpp\"\n#define\
-    \ PROBLEM \"http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_A\"\
+    \ PROBLEM \"https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_A\"\
     \n#line 2 \"include/base.hpp\"\n\n#include <bits/stdc++.h>\nusing namespace std;\n\
     \n#if __has_include(<atcoder/all>)\n    #include <atcoder/all>\n    using namespace\
     \ atcoder;\n    #define HAS_ACL 1\n#else\n    #define HAS_ACL 0\n#endif\n#line\
@@ -85,7 +85,7 @@ data:
     \ cin >> N >> Q;\n    SegmentTree<int, op, e> tree(N);\n    while (Q--) {\n  \
     \      int com, x, y; cin >> com >> x >> y;\n        if (com == 0) tree.set(x,\
     \ y);\n        else cout << tree.prod(x, y+1) << '\\n';\n    }\n}\n"
-  code: "#define PROBLEM \"http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_A\"\
+  code: "#define PROBLEM \"https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_2_A\"\
     \n#include \"../../include/data_structures/SegmentTree.hpp\"\n\nint op(int a,\
     \ int b) {\n    return min(a, b);\n}\n\nint e() {\n    return (1<<31)-1;\n}\n\n\
     int main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int\
@@ -98,7 +98,7 @@ data:
   isVerificationFile: true
   path: verify/data_structures/SegmentTree_ctor.test.cpp
   requiredBy: []
-  timestamp: '2026-11-30 16:40:41+09:00'
+  timestamp: '2026-12-02 01:18:10+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: verify/data_structures/SegmentTree_ctor.test.cpp

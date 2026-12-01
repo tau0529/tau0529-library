@@ -14,11 +14,11 @@ data:
   _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     '*NOT_SPECIAL_COMMENTS*': ''
-    PROBLEM: http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_1_B
+    PROBLEM: https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_1_B
     links:
-    - http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_1_B
+    - https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_1_B
   bundledCode: "#line 1 \"verify/data_structures/WeightedUnionFind.test.cpp\"\n#define\
-    \ PROBLEM \"http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_1_B\"\
+    \ PROBLEM \"https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_1_B\"\
     \n#line 2 \"include/base.hpp\"\n\n#include <bits/stdc++.h>\nusing namespace std;\n\
     \n#if __has_include(<atcoder/all>)\n    #include <atcoder/all>\n    using namespace\
     \ atcoder;\n    #define HAS_ACL 1\n#else\n    #define HAS_ACL 0\n#endif\n#line\
@@ -79,7 +79,7 @@ data:
     \ {\n            int x, y; cin >> x >> y;\n            if (!UF.same(x, y)) cout\
     \ << \"?\\n\";\n            else cout << UF.diff(x, y) << '\\n';\n        }\n\
     \    }\n}\n"
-  code: "#define PROBLEM \"http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_1_B\"\
+  code: "#define PROBLEM \"https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=DSL_1_B\"\
     \n#include \"../../include/data_structures/WeightedUnionFind.hpp\"\n\nint main()\
     \ {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int N, Q;\
     \ cin >> N >> Q;\n    WeightedUnionFind UF(N);\n    while (Q--) {\n        int\
@@ -93,7 +93,7 @@ data:
   isVerificationFile: true
   path: verify/data_structures/WeightedUnionFind.test.cpp
   requiredBy: []
-  timestamp: '2026-11-30 01:45:27+09:00'
+  timestamp: '2026-12-02 01:18:10+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: verify/data_structures/WeightedUnionFind.test.cpp

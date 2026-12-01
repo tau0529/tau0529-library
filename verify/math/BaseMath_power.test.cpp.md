@@ -14,11 +14,11 @@ data:
   _verificationStatusIcon: ':heavy_check_mark:'
   attributes:
     '*NOT_SPECIAL_COMMENTS*': ''
-    PROBLEM: http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_B
+    PROBLEM: https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_B
     links:
-    - http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_B
+    - https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_B
   bundledCode: "#line 1 \"verify/math/BaseMath_power.test.cpp\"\n#define PROBLEM \"\
-    http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_B\"\n#line 2 \"\
+    https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_B\"\n#line 2 \"\
     include/base.hpp\"\n\n#include <bits/stdc++.h>\nusing namespace std;\n\n#if __has_include(<atcoder/all>)\n\
     \    #include <atcoder/all>\n    using namespace atcoder;\n    #define HAS_ACL\
     \ 1\n#else\n    #define HAS_ACL 0\n#endif\n#line 3 \"include/math/BaseMath.hpp\"\
@@ -77,7 +77,7 @@ data:
     \ % 10;\n}\n#line 3 \"verify/math/BaseMath_power.test.cpp\"\n\nint main() {\n\
     \    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n    int M, N; cin\
     \ >> M >> N;\n    cout << power(M, N, 1000000007) << '\\n';\n}\n"
-  code: "#define PROBLEM \"http://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_B\"\
+  code: "#define PROBLEM \"https://judge.u-aizu.ac.jp/onlinejudge/description.jsp?id=NTL_1_B\"\
     \n#include \"../../include/math/BaseMath.hpp\"\n\nint main() {\n    ios::sync_with_stdio(false);\n\
     \    cin.tie(nullptr);\n\n    int M, N; cin >> M >> N;\n    cout << power(M, N,\
     \ 1000000007) << '\\n';\n}"
@@ -87,7 +87,7 @@ data:
   isVerificationFile: true
   path: verify/math/BaseMath_power.test.cpp
   requiredBy: []
-  timestamp: '2026-11-30 16:01:16+09:00'
+  timestamp: '2026-12-02 01:18:10+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: verify/math/BaseMath_power.test.cpp
