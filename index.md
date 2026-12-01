@@ -35,6 +35,9 @@ data:
       path: include/math/IsPrime.hpp
       title: "\u7D20\u6570\u5224\u5B9A(\u30DF\u30E9\u30FC\u30E9\u30D3\u30F3)"
     - icon: ':heavy_check_mark:'
+      path: include/math/LinearSieve.hpp
+      title: "\u7DDA\u5F62\u7BE9"
+    - icon: ':heavy_check_mark:'
       path: include/math/ModMath.hpp
       title: "ModMath(\u6570\u5B66\u95A2\u9023\u306E\u4E8B\u524D\u8A08\u7B97\u3092\
         \u3059\u308Bstruct)"
@@ -85,6 +88,9 @@ data:
     - icon: ':heavy_check_mark:'
       path: verify/math/IsPrime.test.cpp
       title: verify/math/IsPrime.test.cpp
+    - icon: ':heavy_check_mark:'
+      path: verify/math/LinearSieve.test.cpp
+      title: verify/math/LinearSieve.test.cpp
     - icon: ':heavy_check_mark:'
       path: verify/math/ModMath.test.cpp
       title: verify/math/ModMath.test.cpp
