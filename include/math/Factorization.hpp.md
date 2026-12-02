@@ -103,7 +103,7 @@ title: "\u7D20\u56E0\u6570\u5206\u89E3\u30A2\u30EB\u30B4\u30EA\u30BA\u30E0"
   - 前提: n >= 1
 - `vector<int64_t> factors(int64_t n)`: 素因数全列挙（重複あり）: $O(\sqrt{N})$ ✔
   - 前提: n >= 1
-- `int64_t factor_count(int64_t n)`: 素因数の個数（重複あり）: $O(\sqrt{N})$ ✗
+- `int64_t factor_count(int64_t n)`: 素因数の個数（重複あり）: $O(\sqrt{N})$ ✔
   - 前提: n >= 1
 - `vector<int64_t> divisors(int64_t n)`: 約数列挙: $O(\sqrt{N})$ ✔
   - 前提: n >= 1

@@ -12,7 +12,7 @@
 | SparseTable | ✔ |
 | BaseMath | 3/9 |
 | ModMath | ✔ |
-| Factorization | 4/5 |
+| Factorization | ✔ |
 | IsPrime | ✔ |
 | Eratosthenes | ✔ |
-| LinearSieve | 3//9 |
+| LinearSieve | 7//9 |

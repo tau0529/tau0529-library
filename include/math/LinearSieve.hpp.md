@@ -9,6 +9,12 @@ data:
   - icon: ':heavy_check_mark:'
     path: verify/math/LinearSieve.test.cpp
     title: verify/math/LinearSieve.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/math/LinearSieve_factorize.test.cpp
+    title: verify/math/LinearSieve_factorize.test.cpp
+  - icon: ':heavy_check_mark:'
+    path: verify/math/LinearSieve_isprime.test.cpp
+    title: verify/math/LinearSieve_isprime.test.cpp
   _isVerificationFailed: false
   _pathExtension: hpp
   _verificationStatusIcon: ':heavy_check_mark:'
@@ -129,7 +135,9 @@ data:
   timestamp: '2026-12-02 01:48:44+09:00'
   verificationStatus: LIBRARY_ALL_AC
   verifiedWith:
+  - verify/math/LinearSieve_factorize.test.cpp
   - verify/math/LinearSieve.test.cpp
+  - verify/math/LinearSieve_isprime.test.cpp
 documentation_of: include/math/LinearSieve.hpp
 layout: document
 title: "\u7DDA\u5F62\u7BE9"
@@ -143,13 +151,13 @@ Algorithm Lectures参考の線形篩
 
 - `LinearSieve(int n = 0)`: 初期化: $O(N)$ ✔
 - `void init(int n)`: 初期化: $O(N)$ ✔
-- `bool is_prime(int n)`: 素数判定: $O(1)$ ✗
+- `bool is_prime(int n)`: 素数判定: $O(1)$ ✔
 - `vector<int64_t> prime_list(int n)`: n 以下の素数リスト: $O(\pi(N))$ ✔
-- `vector<pair<int64_t, int64_t>> factorize(int n)`: 素因数分解: $O(\log N)$ ✗
+- `vector<pair<int64_t, int64_t>> factorize(int n)`: 素因数分解: $O(\log N)$ ✔
 - `vector<int64_t> factors(int n)`: 素因数全列挙 (重複あり): $O(\log N)$ ✗
-- `int64_t factor_count(int n)`: 素因数の個数 (重複あり): $O(\log N)$ ✗
+- `int64_t factor_count(int n)`: 素因数の個数 (重複あり): $O(\log N)$ ✔
 - `vector<int64_t> divisors(int n)`: 約数列挙: 約数の個数を $d$ として $O(d \log d)$ ✗
-- `int64_t divisor_count(int n)`: 約数の個数: $O(\log N)$ ✗
+- `int64_t divisor_count(int n)`: 約数の個数: $O(\log N)$ ✔
 
 ## 参考文献
 

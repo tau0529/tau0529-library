@@ -50,27 +50,27 @@ data:
     \n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n\
     \    int N, K; cin >> N >> K;\n    map<int, int64_t> M;\n    for (auto [a, b]\
     \ : factorize(N)) {\n        M[a] = b;\n    }\n    int Max = 0, Min = 1;\n   \
-    \ for (int i = 1; i < N; i++) {\n        int c = 0;\n        for (auto [a, b]\
-    \ : factorize(i)) {\n            c += min(M[a], b);\n        }\n        if (c\
-    \ < K) continue;\n        int x = divisor_count(i);\n        if (Max < x) {\n\
-    \            Max = x;\n            Min = i;\n        }\n    }\n    cout << Min\
-    \ << '\\n';\n}\n"
+    \ for (int i = 1; i < N; i++) {\n        if (factor_count(i) < K) continue;\n\
+    \        int c = 0;\n        for (auto [a, b] : factorize(i)) {\n            c\
+    \ += min(M[a], b);\n        }\n        if (c < K) continue;\n        int x = divisor_count(i);\n\
+    \        if (Max < x) {\n            Max = x;\n            Min = i;\n        }\n\
+    \    }\n    cout << Min << '\\n';\n}\n"
   code: "#define PROBLEM \"https://yukicoder.me/problems/no/811\"\n#include \"../../include/math/Factorization.hpp\"\
     \n\nint main() {\n    ios::sync_with_stdio(false);\n    cin.tie(nullptr);\n\n\
     \    int N, K; cin >> N >> K;\n    map<int, int64_t> M;\n    for (auto [a, b]\
     \ : factorize(N)) {\n        M[a] = b;\n    }\n    int Max = 0, Min = 1;\n   \
-    \ for (int i = 1; i < N; i++) {\n        int c = 0;\n        for (auto [a, b]\
-    \ : factorize(i)) {\n            c += min(M[a], b);\n        }\n        if (c\
-    \ < K) continue;\n        int x = divisor_count(i);\n        if (Max < x) {\n\
-    \            Max = x;\n            Min = i;\n        }\n    }\n    cout << Min\
-    \ << '\\n';\n}"
+    \ for (int i = 1; i < N; i++) {\n        if (factor_count(i) < K) continue;\n\
+    \        int c = 0;\n        for (auto [a, b] : factorize(i)) {\n            c\
+    \ += min(M[a], b);\n        }\n        if (c < K) continue;\n        int x = divisor_count(i);\n\
+    \        if (Max < x) {\n            Max = x;\n            Min = i;\n        }\n\
+    \    }\n    cout << Min << '\\n';\n}"
   dependsOn:
   - include/math/Factorization.hpp
   - include/base.hpp
   isVerificationFile: true
   path: verify/math/Factorization_divisor_count.test.cpp
   requiredBy: []
-  timestamp: '2026-11-30 18:26:34+09:00'
+  timestamp: '2026-12-02 20:38:10+09:00'
   verificationStatus: TEST_ACCEPTED
   verifiedWith: []
 documentation_of: verify/math/Factorization_divisor_count.test.cpp

@@ -92,6 +92,12 @@ data:
       path: verify/math/LinearSieve.test.cpp
       title: verify/math/LinearSieve.test.cpp
     - icon: ':heavy_check_mark:'
+      path: verify/math/LinearSieve_factorize.test.cpp
+      title: verify/math/LinearSieve_factorize.test.cpp
+    - icon: ':heavy_check_mark:'
+      path: verify/math/LinearSieve_isprime.test.cpp
+      title: verify/math/LinearSieve_isprime.test.cpp
+    - icon: ':heavy_check_mark:'
       path: verify/math/ModMath.test.cpp
       title: verify/math/ModMath.test.cpp
     - icon: ':heavy_check_mark:'
