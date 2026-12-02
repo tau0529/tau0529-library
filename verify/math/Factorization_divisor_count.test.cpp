@@ -12,6 +12,7 @@ int main() {
     }
     int Max = 0, Min = 1;
     for (int i = 1; i < N; i++) {
+        if (factor_count(i) < K) continue;
         int c = 0;
         for (auto [a, b] : factorize(i)) {
             c += min(M[a], b);
