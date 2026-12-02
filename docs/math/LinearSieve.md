@@ -7,7 +7,7 @@ documentation_of: ../../include/math/LinearSieve.hpp
 
 Algorithm Lectures参考の線形篩
 
-- 備考: 大体 2e8 の構築が0.1秒
+- 備考: 大体 2e7 の構築が0.1秒
 
 ## 仕様
 
