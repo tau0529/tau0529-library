@@ -2,11 +2,11 @@
 #include "../base.hpp"
 
 /// @brief mod上の計算
-/// @pre modは素数
-/// @note 大体3e7の構築が1秒です 最初に全部構築したほうが早い
+/// @pre modはintに収まる素数
+/// @note 大体8e6の構築が0.1秒 最初に全部構築したほうが早い
 struct ModMath {
     int64_t mod;
-    vector<int64_t> inv_, fact_, ifact_;
+    vector<int> inv_, fact_, ifact_;
 
     /// @brief 初期化
     /// @param n 事前計算する最大値
@@ -27,14 +27,14 @@ struct ModMath {
     void init(int n, int64_t m = 998244353) {
         n = max(2, n);
         mod = m;
-        assert(2 <= mod && mod < INT_MAX && 0 <= n && n < mod);
+        assert(2 <= mod && mod <= INT_MAX && 0 <= n && n < mod);
         inv_.assign(n + 1, 1);
         fact_.assign(n + 1, 1);
         ifact_.assign(n + 1, 1);
         for (int64_t i = 2; i <= n; i++) {
             inv_[i] = mod - (mod / i) * inv_[mod % i] % mod;
-            fact_[i] = fact_[i - 1] * i % mod;
-            ifact_[i] = ifact_[i - 1] * inv_[i] % mod;
+            fact_[i] = i * fact_[i - 1] % mod;
+            ifact_[i] = (int64_t)ifact_[i - 1] * inv_[i] % mod;
         }
     }
 
@@ -52,8 +52,8 @@ struct ModMath {
         ifact_.resize(n + 1);
         for (int64_t i = old; i <= n; i++) {
             inv_[i] = mod - (mod / i) * inv_[mod % i] % mod;
-            fact_[i] = fact_[i - 1] * i % mod;
-            ifact_[i] = ifact_[i - 1] * inv_[i] % mod;
+            fact_[i] = i * fact_[i - 1] % mod;
+            ifact_[i] = (int64_t)ifact_[i - 1] * inv_[i] % mod;
         }
     }
 
@@ -91,7 +91,7 @@ struct ModMath {
         assert(n >= 0);
         if (r < 0 || n < r) return 0;
         extend(n);
-        return fact_[n] * ifact_[n - r] % mod;
+        return (int64_t)fact_[n] * ifact_[n - r] % mod;
     }
 
     /// @brief nCr
@@ -101,7 +101,7 @@ struct ModMath {
         assert(n >= 0);
         if (r < 0 || n < r) return 0;
         extend(n);
-        return fact_[n] * ifact_[r] % mod * ifact_[n - r] % mod;
+        return (int64_t)fact_[n] * ifact_[r] % mod * ifact_[n - r] % mod;
     }
 
     /// @brief nHr
